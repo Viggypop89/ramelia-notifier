@@ -4,7 +4,7 @@
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
       "row_data": "05.12.2026 23:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Holmengra Pilotboarding",
-      "timestamp": "2026-12-05T01:25:10.441371",
+      "timestamp": "2026-12-05T09:51:08.316426",
       "cells": [
         "05.12.2026 23:00",
         "SGWI",
@@ -18,5 +18,5 @@
       "row_index": 0
     }
   ],
-  "last_check": "2026-12-05T01:25:27.616508"
+  "last_check": "2026-12-05T09:51:25.028127"
 }
