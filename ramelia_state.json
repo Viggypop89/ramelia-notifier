@@ -3,27 +3,10 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "15.12.2026 11:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Holmengra Pilotboarding | Mongstad",
-      "timestamp": "2026-12-15T02:52:09.390279",
+      "row_data": "16.12.2026 20:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fonnesflaket Anchorage",
+      "timestamp": "2026-12-15T23:26:00.704346",
       "cells": [
-        "15.12.2026 11:00",
-        "SGWI",
-        "RAMELIA",
-        "12770",
-        "Chemical/Products Tanker",
-        "Holmengra Pilotboarding",
-        "Mongstad"
-      ],
-      "table_index": 1,
-      "row_index": 0
-    },
-    {
-      "dispatch_area": "Kvitsøy losformidling",
-      "station": "-- All --",
-      "row_data": "16.12.2026 10:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fonnesflaket Anchorage",
-      "timestamp": "2026-12-15T02:52:09.929781",
-      "cells": [
-        "16.12.2026 10:00",
+        "16.12.2026 20:00",
         "SGWI",
         "RAMELIA",
         "12770",
@@ -32,15 +15,15 @@
         "Fonnesflaket Anchorage"
       ],
       "table_index": 1,
-      "row_index": 1
+      "row_index": 0
     },
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "16.12.2026 18:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Holmengra Pilotboarding",
-      "timestamp": "2026-12-15T02:52:10.465799",
+      "row_data": "17.12.2026 02:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Holmengra Pilotboarding",
+      "timestamp": "2026-12-15T23:26:01.426694",
       "cells": [
-        "16.12.2026 18:00",
+        "17.12.2026 02:00",
         "SGWI",
         "RAMELIA",
         "12770",
@@ -49,8 +32,8 @@
         "Holmengra Pilotboarding"
       ],
       "table_index": 1,
-      "row_index": 2
+      "row_index": 1
     }
   ],
-  "last_check": "2026-12-15T02:52:27.981226"
+  "last_check": "2026-12-15T23:26:18.355272"
 }
