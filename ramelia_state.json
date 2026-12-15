@@ -3,16 +3,16 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "15.12.2026 10:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Holmengra Pilotboarding | Fonnesflaket Anchorage",
-      "timestamp": "2026-12-14T06:31:18.114414",
+      "row_data": "15.12.2026 11:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Holmengra Pilotboarding | Mongstad",
+      "timestamp": "2026-12-15T02:52:09.390279",
       "cells": [
-        "15.12.2026 10:00",
+        "15.12.2026 11:00",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
         "Holmengra Pilotboarding",
-        "Fonnesflaket Anchorage"
+        "Mongstad"
       ],
       "table_index": 1,
       "row_index": 0
@@ -20,16 +20,16 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "16.12.2026 10:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Mongstad",
-      "timestamp": "2026-12-14T06:31:18.545286",
+      "row_data": "16.12.2026 10:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fonnesflaket Anchorage",
+      "timestamp": "2026-12-15T02:52:09.929781",
       "cells": [
         "16.12.2026 10:00",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
-        "Fonnesflaket Anchorage",
-        "Mongstad"
+        "Mongstad",
+        "Fonnesflaket Anchorage"
       ],
       "table_index": 1,
       "row_index": 1
@@ -37,20 +37,20 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "17.12.2026 10:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Holmengra Pilotboarding",
-      "timestamp": "2026-12-14T06:31:18.960286",
+      "row_data": "16.12.2026 18:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Holmengra Pilotboarding",
+      "timestamp": "2026-12-15T02:52:10.465799",
       "cells": [
-        "17.12.2026 10:00",
+        "16.12.2026 18:00",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
-        "Mongstad",
+        "Fonnesflaket Anchorage",
         "Holmengra Pilotboarding"
       ],
       "table_index": 1,
       "row_index": 2
     }
   ],
-  "last_check": "2026-12-14T06:31:36.236336"
+  "last_check": "2026-12-15T02:52:27.981226"
 }
