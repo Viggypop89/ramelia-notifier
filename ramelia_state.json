@@ -3,8 +3,8 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "16.12.2026 20:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fonnesflaket Anchorage",
-      "timestamp": "2026-12-15T23:26:00.704346",
+      "row_data": "16.12.2026 20:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Haugsoytangen Anchorage",
+      "timestamp": "2026-12-16T10:19:48.585393",
       "cells": [
         "16.12.2026 20:00",
         "SGWI",
@@ -12,7 +12,7 @@
         "12770",
         "Chemical/Products Tanker",
         "Mongstad",
-        "Fonnesflaket Anchorage"
+        "Haugsoytangen Anchorage"
       ],
       "table_index": 1,
       "row_index": 0
@@ -20,20 +20,20 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "17.12.2026 02:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Holmengra Pilotboarding",
-      "timestamp": "2026-12-15T23:26:01.426694",
+      "row_data": "17.12.2026 00:01 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Haugsoytangen Anchorage | Holmengra Pilotboarding",
+      "timestamp": "2026-12-16T10:19:49.223132",
       "cells": [
-        "17.12.2026 02:00",
+        "17.12.2026 00:01",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
-        "Fonnesflaket Anchorage",
+        "Haugsoytangen Anchorage",
         "Holmengra Pilotboarding"
       ],
       "table_index": 1,
       "row_index": 1
     }
   ],
-  "last_check": "2026-12-15T23:26:18.355272"
+  "last_check": "2026-12-16T10:20:06.871485"
 }
