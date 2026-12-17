@@ -3,16 +3,17 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "17.12.2026 17:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Haugsoytangen Anchorage",
-      "timestamp": "2026-12-17T07:48:57.184488",
+      "row_data": "17.12.2026 19:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Haugsoytangen Anchorage | x",
+      "timestamp": "2026-12-17T15:11:36.882605",
       "cells": [
-        "17.12.2026 17:00",
+        "17.12.2026 19:00",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
         "Mongstad",
-        "Haugsoytangen Anchorage"
+        "Haugsoytangen Anchorage",
+        "x"
       ],
       "table_index": 1,
       "row_index": 0
@@ -20,10 +21,10 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "17.12.2026 20:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Haugsoytangen Anchorage | Holmengra Pilotboarding",
-      "timestamp": "2026-12-17T07:48:57.796410",
+      "row_data": "17.12.2026 23:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Haugsoytangen Anchorage | Holmengra Pilotboarding",
+      "timestamp": "2026-12-17T15:11:37.713378",
       "cells": [
-        "17.12.2026 20:00",
+        "17.12.2026 23:00",
         "SGWI",
         "RAMELIA",
         "12770",
@@ -35,5 +36,5 @@
       "row_index": 1
     }
   ],
-  "last_check": "2026-12-17T07:49:15.394484"
+  "last_check": "2026-12-17T15:11:55.583308"
 }
