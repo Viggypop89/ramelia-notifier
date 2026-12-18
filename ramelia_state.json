@@ -1,23 +1,4 @@
 {
-  "last_data": [
-    {
-      "dispatch_area": "Kvitsøy losformidling",
-      "station": "-- All --",
-      "row_data": "18.12.2026 00:01 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Haugsoytangen Anchorage | Holmengra Pilotboarding | x",
-      "timestamp": "2026-12-17T23:10:56.807649",
-      "cells": [
-        "18.12.2026 00:01",
-        "SGWI",
-        "RAMELIA",
-        "12770",
-        "Chemical/Products Tanker",
-        "Haugsoytangen Anchorage",
-        "Holmengra Pilotboarding",
-        "x"
-      ],
-      "table_index": 1,
-      "row_index": 0
-    }
-  ],
-  "last_check": "2026-12-17T23:11:14.639800"
+  "last_data": null,
+  "last_check": "2026-12-18T02:29:57.704476"
 }
