@@ -4,7 +4,7 @@
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
       "row_data": "28.12.2026 16:30 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Holmengra Pilotboarding | Fonnesflaket Anchorage",
-      "timestamp": "2026-12-27T16:41:24.154020",
+      "timestamp": "2026-12-27T21:07:03.829294",
       "cells": [
         "28.12.2026 16:30",
         "SGWI",
@@ -21,7 +21,7 @@
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
       "row_data": "30.12.2026 23:59 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Mongstad",
-      "timestamp": "2026-12-27T16:41:24.882312",
+      "timestamp": "2026-12-27T21:07:04.507057",
       "cells": [
         "30.12.2026 23:59",
         "SGWI",
@@ -38,7 +38,7 @@
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
       "row_data": "01.01.2027 09:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fedjeosen Pilotboarding",
-      "timestamp": "2026-12-27T16:41:25.605394",
+      "timestamp": "2026-12-27T21:07:05.136319",
       "cells": [
         "01.01.2027 09:00",
         "SGWI",
@@ -52,5 +52,5 @@
       "row_index": 2
     }
   ],
-  "last_check": "2026-12-27T16:41:42.861249"
+  "last_check": "2026-12-27T21:07:22.891005"
 }
