@@ -3,16 +3,16 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "28.12.2026 16:30 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Holmengra Pilotboarding | Fonnesflaket Anchorage",
-      "timestamp": "2026-12-28T08:54:11.296894",
+      "row_data": "29.12.2026 02:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Haugsoytangen Anchorage | Mongstad",
+      "timestamp": "2026-12-28T20:09:56.874319",
       "cells": [
-        "28.12.2026 16:30",
+        "29.12.2026 02:00",
         "SGWI",
         "RAMELIA",
         "12770",
         "Chemical/Products Tanker",
-        "Holmengra Pilotboarding",
-        "Fonnesflaket Anchorage"
+        "Haugsoytangen Anchorage",
+        "Mongstad"
       ],
       "table_index": 1,
       "row_index": 0
@@ -20,27 +20,10 @@
     {
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
-      "row_data": "30.12.2026 23:59 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Fonnesflaket Anchorage | Mongstad",
-      "timestamp": "2026-12-28T08:54:12.035649",
+      "row_data": "30.12.2026 04:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fedjeosen Pilotboarding",
+      "timestamp": "2026-12-28T20:09:57.740157",
       "cells": [
-        "30.12.2026 23:59",
-        "SGWI",
-        "RAMELIA",
-        "12770",
-        "Chemical/Products Tanker",
-        "Fonnesflaket Anchorage",
-        "Mongstad"
-      ],
-      "table_index": 1,
-      "row_index": 1
-    },
-    {
-      "dispatch_area": "Kvitsøy losformidling",
-      "station": "-- All --",
-      "row_data": "01.01.2027 09:00 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fedjeosen Pilotboarding",
-      "timestamp": "2026-12-28T08:54:12.710431",
-      "cells": [
-        "01.01.2027 09:00",
+        "30.12.2026 04:00",
         "SGWI",
         "RAMELIA",
         "12770",
@@ -49,8 +32,8 @@
         "Fedjeosen Pilotboarding"
       ],
       "table_index": 1,
-      "row_index": 2
+      "row_index": 1
     }
   ],
-  "last_check": "2026-12-28T08:54:31.456201"
+  "last_check": "2026-12-28T20:10:16.629574"
 }
