@@ -4,7 +4,7 @@
       "dispatch_area": "Kvitsøy losformidling",
       "station": "-- All --",
       "row_data": "30.12.2026 03:30 | SGWI | RAMELIA | 12770 | Chemical/Products Tanker | Mongstad | Fedjeosen Pilotboarding | x",
-      "timestamp": "2026-12-30T00:48:18.389509",
+      "timestamp": "2026-12-30T07:25:19.425689",
       "cells": [
         "30.12.2026 03:30",
         "SGWI",
@@ -19,5 +19,5 @@
       "row_index": 0
     }
   ],
-  "last_check": "2026-12-30T00:48:36.825582"
+  "last_check": "2026-12-30T07:25:37.960032"
 }
